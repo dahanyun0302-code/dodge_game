@@ -1,0 +1,8 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Player's saved record (local data, not source)
+HIGH_SCORE.TXT
